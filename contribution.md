@@ -10,11 +10,15 @@ Geetansh Goyal(LAB2)
 
 -Priyanshu Verma(Lab1)
 
+-Sk Izaz Ahmed(Lab2)
+
+
 -Apish Rana(Lab2)
 
 -Rajveer Singh(Lab2)
 
 -Raaj Patre 
+
 
 
 
