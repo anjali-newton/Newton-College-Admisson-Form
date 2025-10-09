@@ -1,5 +1,12 @@
 # Contribute your name
 -Aadarsh Kumar Patel(Lab2)
 
+
 Geetansh Goyal(LAB2)
+-Rishit Vishal Jain(Lab2)
+
 -Priyanshu Verma(Lab1)
+-Rajveer Singh(Lab2)
+
+-Raaj Patre 
+
