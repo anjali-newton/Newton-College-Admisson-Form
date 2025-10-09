@@ -4,6 +4,7 @@
 -Rishit Vishal Jain(Lab2)
 
 -Priyanshu Verma(Lab1)
+-Rajveer Singh(Lab2)
 
 -Raaj Patre 
 
